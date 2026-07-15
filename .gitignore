@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+model/
+data/development/rasters/
+data/test/rasters/
+*.onnx
+*.tif
+
+predictions.json

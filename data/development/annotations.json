@@ -1,0 +1,188 @@
+{
+  "coordinate_conventions": {
+    "geographic_crs": "EPSG:4326",
+    "geographic_order": [
+      "longitude",
+      "latitude"
+    ],
+    "pixel_origin": "upper-left raster corner is (0, 0); first pixel centre is (0.5, 0.5)",
+    "pixel_x": "continuous raster column coordinate",
+    "pixel_y": "continuous raster row coordinate"
+  },
+  "scenes": [
+    {
+      "markers": [
+        {
+          "latitude": 11.475069286028965,
+          "longitude": 77.80969045331365,
+          "marker_id": "dev_001_marker_001",
+          "pixel_x": 14086.870933037251,
+          "pixel_y": 7732.5687327980995
+        },
+        {
+          "latitude": 11.474947288112915,
+          "longitude": 77.81806472880983,
+          "marker_id": "dev_001_marker_002",
+          "pixel_x": 40915.79583519697,
+          "pixel_y": 7866.464561611414
+        },
+        {
+          "latitude": 11.473951964334436,
+          "longitude": 77.81056889808463,
+          "marker_id": "dev_001_marker_003",
+          "pixel_x": 16936.194119546562,
+          "pixel_y": 11333.67416550219
+        },
+        {
+          "latitude": 11.472806620489912,
+          "longitude": 77.8075665636234,
+          "marker_id": "dev_001_marker_004",
+          "pixel_x": 7355.196531075984,
+          "pixel_y": 15147.123596645892
+        },
+        {
+          "latitude": 11.472588281716307,
+          "longitude": 77.81734855359741,
+          "marker_id": "dev_001_marker_005",
+          "pixel_x": 38696.6837018393,
+          "pixel_y": 15550.013915896416
+        },
+        {
+          "latitude": 11.471887310558847,
+          "longitude": 77.81106301102541,
+          "marker_id": "dev_001_marker_006",
+          "pixel_x": 18584.459399923682,
+          "pixel_y": 18023.33156350255
+        },
+        {
+          "latitude": 11.471755098026904,
+          "longitude": 77.81522251816416,
+          "marker_id": "dev_001_marker_007",
+          "pixel_x": 31912.81515679881,
+          "pixel_y": 18322.484886549413
+        },
+        {
+          "latitude": 11.471455698279165,
+          "longitude": 77.80922083739685,
+          "marker_id": "dev_001_marker_008",
+          "pixel_x": 12697.114961411804,
+          "pixel_y": 19482.631808184087
+        },
+        {
+          "latitude": 11.4701895159067,
+          "longitude": 77.81506378307455,
+          "marker_id": "dev_001_marker_009",
+          "pixel_x": 31454.0576537624,
+          "pixel_y": 23411.817226327956
+        },
+        {
+          "latitude": 11.469571441369384,
+          "longitude": 77.81236445046014,
+          "marker_id": "dev_001_marker_010",
+          "pixel_x": 22826.833146482706,
+          "pixel_y": 25503.572834163904
+        }
+      ],
+      "scene_id": "dev_001"
+    },
+    {
+      "markers": [],
+      "scene_id": "dev_002"
+    },
+    {
+      "markers": [
+        {
+          "latitude": 15.068932766244036,
+          "longitude": 78.01647860445283,
+          "marker_id": "dev_003_marker_001",
+          "pixel_x": 9684.396645249799,
+          "pixel_y": 7586.021865643561
+        },
+        {
+          "latitude": 15.068977605103596,
+          "longitude": 78.01995198344852,
+          "marker_id": "dev_003_marker_002",
+          "pixel_x": 18795.69985094387,
+          "pixel_y": 7588.36184630543
+        },
+        {
+          "latitude": 15.068706923059745,
+          "longitude": 78.02237000905963,
+          "marker_id": "dev_003_marker_003",
+          "pixel_x": 25127.582953904755,
+          "pixel_y": 8404.77134899795
+        },
+        {
+          "latitude": 15.067888250000264,
+          "longitude": 78.02367819745677,
+          "marker_id": "dev_003_marker_004",
+          "pixel_x": 28528.703581419773,
+          "pixel_y": 10660.878328159451
+        },
+        {
+          "latitude": 15.067681461765797,
+          "longitude": 78.02119380739227,
+          "marker_id": "dev_003_marker_005",
+          "pixel_x": 22005.30863719806,
+          "pixel_y": 11130.921943433583
+        },
+        {
+          "latitude": 15.066982150152468,
+          "longitude": 78.02519195978154,
+          "marker_id": "dev_003_marker_006",
+          "pixel_x": 32465.823367563076,
+          "pixel_y": 13160.221422061324
+        },
+        {
+          "latitude": 15.066710921369957,
+          "longitude": 78.02187809549338,
+          "marker_id": "dev_003_marker_007",
+          "pixel_x": 23764.57536175847,
+          "pixel_y": 13774.831967547536
+        },
+        {
+          "latitude": 15.066431798824778,
+          "longitude": 78.024345060784,
+          "marker_id": "dev_003_marker_008",
+          "pixel_x": 30224.571769755334,
+          "pixel_y": 14615.68939319253
+        }
+      ],
+      "scene_id": "dev_003"
+    },
+    {
+      "markers": [
+        {
+          "latitude": 22.348734617826516,
+          "longitude": 75.09786741832144,
+          "marker_id": "dev_004_marker_001",
+          "pixel_x": 10821.296948280185,
+          "pixel_y": 6222.993042901158
+        },
+        {
+          "latitude": 22.347853037514408,
+          "longitude": 75.09593202098891,
+          "marker_id": "dev_004_marker_002",
+          "pixel_x": 5129.316948279738,
+          "pixel_y": 9014.73590002954
+        },
+        {
+          "latitude": 22.3465876159246,
+          "longitude": 75.09542010812652,
+          "marker_id": "dev_004_marker_003",
+          "pixel_x": 3625.84266256541,
+          "pixel_y": 13017.707328617573
+        },
+        {
+          "latitude": 22.34649177330674,
+          "longitude": 75.09618234338029,
+          "marker_id": "dev_004_marker_004",
+          "pixel_x": 5868.494091136381,
+          "pixel_y": 13319.393042892218
+        }
+      ],
+      "scene_id": "dev_004"
+    }
+  ],
+  "schema_version": "1.0"
+}

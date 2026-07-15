@@ -1,0 +1,9 @@
+{
+  "scenes": [
+    {
+      "raster_path": "rasters/dev_001.tif",
+      "scene_id": "dev_001"
+    }
+  ],
+  "schema_version": "1.0"
+}
